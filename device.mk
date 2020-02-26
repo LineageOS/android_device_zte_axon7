@@ -374,6 +374,7 @@ PRODUCT_PACKAGES += \
 
 # Recovery
 PRODUCT_PACKAGES += \
+    fastbootd \
     librecovery_updater_axon7
 
 # RIL

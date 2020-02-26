@@ -1,6 +1,9 @@
 # Dex2oat
 dalvik.vm.dex2oat64.enabled=true
 
+# fastbootd
+ro.fastbootd.available=true
+
 # Radio
 DEVICE_PROVISIONED=1
 ril.subscription.types=NV,RUIM
