@@ -1,0 +1,29 @@
+From c074e365960d5c13515bea02f3c73bebb6668d0b Mon Sep 17 00:00:00 2001
+From: Ricky Cheung <rcheung844@gmail.com>
+Date: Mon, 28 Dec 2026 00:44:06 +0800
+Subject: [PATCH] axon7: audio: hal: Usecase support for HiFi output as direct
+ PCM
+
+Change-Id: I7a33e987120294e6d5c63a77a2027bfe81260104
+---
+ hal/audio_hw.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/hal/audio_hw.c b/hal/audio_hw.c
+index 902daaf..4b5df10 100644
+--- a/hal/audio_hw.c
++++ b/hal/audio_hw.c
+@@ -6259,7 +6259,9 @@ int adev_open_output_stream(struct audio_hw_device *dev,
+         }
+ #endif
+     } else if (audio_is_linear_pcm(out->format) &&
+-        out->flags == AUDIO_OUTPUT_FLAG_NONE && is_usb_dev) {
++        ((out->flags == AUDIO_OUTPUT_FLAG_NONE && is_usb_dev) ||
++        ((out->flags & AUDIO_OUTPUT_FLAG_DIRECT) &&
++            !(out->flags & AUDIO_OUTPUT_FLAG_COMPRESS_OFFLOAD)))) {
+         out->channel_mask = config->channel_mask;
+         out->sample_rate = config->sample_rate;
+         out->format = config->format;
+-- 
+2.56.1
+
