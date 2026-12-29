@@ -1,2 +1,10 @@
 # Dex2oat
 dalvik.vm.dex2oat64.enabled=true
+
+# Radio
+DEVICE_PROVISIONED=1
+ril.subscription.types=NV,RUIM
+ro.telephony.use_old_mnc_mcc_format=true
+
+# Voice assistant
+ro.opa.eligible_device=true

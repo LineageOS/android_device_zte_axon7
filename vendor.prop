@@ -98,7 +98,7 @@ persist.debug.wfd.enable=1
 persist.demo.hdmirotationlock=false
 ro.hardware.egl=adreno
 ro.opengles.version=196610
-ro.qualcomm.display.paneltype=1
+ro.vendor.display.paneltype=1
 vendor.display.disable_rotator_split=1
 vendor.display.disable_scaler=1
 vendor.display.disable_skip_validate=1
@@ -121,7 +121,6 @@ vendor.vidc.enc.disable.pq=true
 ro.vendor.extension_library=libqti-perfd-client.so
 
 # Radio
-DEVICE_PROVISIONED=1
 persist.radio.multisim.config=dsds
 persist.vendor.radio.add_power_save=1
 persist.vendor.radio.apm_sim_not_pwdn=1
@@ -135,23 +134,10 @@ persist.vendor.radio.rat_on=combine
 persist.vendor.radio.sap_silent_pin=true
 persist.vendor.radio.sib16_support=1
 persist.vendor.radio.sw_mbn_update=0
-ril.subscription.types=NV,RUIM
-ro.carrier.openmarket=true
 ro.telephony.call_ring.multiple=false
 ro.telephony.default_cdma_sub=0
 ro.telephony.default_network=10,10
-ro.telephony.use_old_mnc_mcc_format=true
 persist.sys.fflag.override.settings_network_and_internet_v2=true
-
-# RmNet Data
-persist.data.df.agg.dl_pkt=10
-persist.data.df.agg.dl_size=4096
-persist.data.df.dl_mode=5
-persist.data.df.iwlan_mux=9
-persist.data.df.mux_count=8
-persist.data.df.ul_mode=5
-persist.data.wda.enable=true
-persist.rmnet.data.enable=true
 
 # Sensors
 ro.vendor.sensors.dev_ori=false
@@ -167,6 +153,3 @@ ro.soc.model=MSM8996
 
 # USB
 vendor.usb.controller=6a00000.dwc3
-
-# Voice assistant
-ro.opa.eligible_device=true
