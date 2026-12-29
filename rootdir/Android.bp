@@ -47,14 +47,6 @@ prebuilt_etc {
     vendor: true,
 }
 
-// Copy the power config for recovery too
-prebuilt_etc {
-    name: "init.recovery.qcom.rc",
-    src: "etc/init.qcom.power.rc",
-    sub_dir: "init",
-    recovery: true,
-}
-
 prebuilt_etc {
     name: "ueventd.qcom.rc",
     filename: "ueventd.rc",
